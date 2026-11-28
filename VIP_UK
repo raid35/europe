@@ -24,9 +24,16 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wnj8aqoogh/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-#EXTINF:-1 tvg-id="PREMIER LEAGUE+ HD" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.R5YNR7NEL4gDdhSusuvJuAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="SKY", SKY PREMIER LEAGUE+ 
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/61164/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-id="Sky Sport Mix" tvg-logo="https://tv.assets.pressassociation.io/97670117-a834-59bf-ade9-28a6436aa59e.png" group-title="SKY", Sky Sport Mix
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd
 #EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
