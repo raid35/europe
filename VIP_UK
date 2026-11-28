@@ -14,6 +14,10 @@ https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/rbem8rorcw/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://th.bing.com/th/id/OIP.uFsDdgdZjjFopz2Hu7fazAHaHa?w=177&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="SKY" SKY SPORTS EPL 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wnj8aqoogh/out/v1/b427d030aa6c40b1ab5acccc70497a2f/cenc.mpd
 #EXTINF:-1 tvg-id="SKY TOP EVENT FHD" tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/sky-sport-top-eventde.png" group-title="SKY", SKY TOP EVENT 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -23,9 +27,14 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #EXTINF:-1 tvg-id="PREMIER LEAGUE+ HD" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.R5YNR7NEL4gDdhSusuvJuAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="SKY", SKY PREMIER LEAGUE+ 
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/61164/load-playlist-multi?&.m3u8
-#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://th.bing.com/th/id/OIP.uFsDdgdZjjFopz2Hu7fazAHaHa?w=177&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="SKY" SKY SPORTS EPL 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 3
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 4
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd
 #EXTINF:-1 tvg-id="SKY SPORT F1 FHD" tvg-logo="https://m.media-amazon.com/images/M/MV5BMDQ1MGMyNGMtNTg0OC00NWNiLWI2N2QtNDFmZmYyOWIzYTU4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="SKY", SKY SPORT F1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
