@@ -14,7 +14,7 @@ https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/rbem8rorcw/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://th.bing.com/th/id/OIP.uFsDdgdZjjFopz2Hu7fazAHaHa?w=177&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="SKY" SKY SPORTS EPL 
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://th.bing.com/th/id/OIP.uFsDdgdZjjFopz2Hu7fazAHaHa?w=177&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="SKY", SKY SPORTS EPL 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wnj8aqoogh/out/v1/b427d030aa6c40b1ab5acccc70497a2f/cenc.mpd
