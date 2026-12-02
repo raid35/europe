@@ -1,5 +1,4 @@
 #EXTM3U
-https://webtvstream.bhtelecom.ba/hls15/as_premium3.mpd?n=
 #EXTINF:-1 tvg-id="as_premium" tvg-logo="https://bigtv.rs/logo_kanala/arena_premium_4_hd.png" group-title="as_premium", as_premium 4
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
