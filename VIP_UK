@@ -15,6 +15,17 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+#EXTINF:-1 tvg-logo="https://th.bing.com/th?id=OIF.n4jttCy%2bda76od255UBQow&r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="SKY", SKY SPORTS CRICKET+
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://th.bing.com/th/id/OIP.uFsDdgdZjjFopz2Hu7fazAHaHa?w=177&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="SKY", SKY SPORTS EPL 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f404176af313f74c520521b7a6d76156:c120d435e609973b7ab055256ea669be
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m636pbwdoj/out/v1/2a8e0906b64d4fdc8799a6f301103cd1/cenc.mpd
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://th.bing.com/th/id/OIP.uFsDdgdZjjFopz2Hu7fazAHaHa?w=177&h=180&c=7&r=0&o=7&pid=1.7&rm=3" group-title="SKY", SKY SPORTS EPL 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gtq6ajvyxl/out/v1/5c522b4407bf46ffa06d4cec71c042e9/cenc.mpd
 #EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=93e1d15c8dfd3e68de960641d116fbde:6904590fe67915b0efe7f617604c7ddc
@@ -91,17 +102,6 @@ https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/bcj3iscpd6/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Brentford%20Vs%20Arsenal.jpg" group-title="Football", SKY SPORT PL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f404176af313f74c520521b7a6d76156:c120d435e609973b7ab055256ea669be
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m636pbwdoj/out/v1/2a8e0906b64d4fdc8799a6f301103cd1/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Newcastle%20United%20Vs%20Manchester%20United.jpg" group-title="Football", SKY SPORT PL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gtq6ajvyxl/out/v1/5c522b4407bf46ffa06d4cec71c042e9/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chelsea%20Vs%20Crystal%20Palace.jpg" group-title="Football", SKY SPORTS CRICKET+
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chelsea%20Vs%20Crystal%20Palace.jpg" group-title="Football", FASTER
 #EXTVLCOPT:http-referrer=https://sportslivenow.top/
 https://live-pull.aisports.mobi/moviebox/device02/playlist.m3u8?sign=0ebe6b305f3e6e81d04045502d48d5be&t=1796240245
@@ -110,10 +110,6 @@ https://live-pull.aisports.mobi/moviebox/device02/playlist.m3u8?sign=0ebe6b305f3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=19a31d8a161639475f374e58b26778a4:9f7da000055b700355e1fcf8e59d32ba
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vjysvnfoyi/out/v1/32c3210b32ea458cb51341fcd356b527/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Como%20Vs%20Cremonese.jpg" group-title="Football", ITALIA1 SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587
-https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Barcelona%20Vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="Football", DAZN DE
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8b92d142ab56a05f1b7d78381435ce44:0ed3529900dac498e78f5b959bdabf4c
