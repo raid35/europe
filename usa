@@ -114,11 +114,17 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b6e646d15d2ddfcf74c41ef6574b90fc:5c8bb38d3758dca73ad0ba63d6ba2841
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jvrno3jef2/out/v1/0f66f4d875f04d7d91f6210461dd7b52/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Barcelona%20Vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="Football",  WATCHPARTY 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=009cb87c757a3c6e4e668ac9f615d8d0:37bd2eca8e6342d8bfed0509e43b7cc1
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7nyg9pgrjh/out/v1/c0f4d8ddc33844a1abd5ef716d2544e0/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/FC%20Barcelona%20Vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="Football",  DOUBLEHEADER 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b3b715f93563b39a791819ed4fa29275:4c7c698b470e475e79b06497803aace3
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7zx03i7x7q/out/v1/f3248326b4eb453bb673d71f6febb5a1/cenc.mpd
+#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.95Jp5WRlRe-HT8NSyZCTbgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Boxing", SmackDown Vs SmackDown - WWE SMACK+ HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/61171/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://bellmedia-images.imgix.net/lede/wp-content/uploads/2024/11/USA_Network_Colour_500x500.png?auto=format&q=60&crop=faces%2C%20edges&ixlib=react-9.8.1&w=3524" group-title="Boxing", usa network tv
+https://admin2.formaturamaxi.com.br/wwe.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20Vs%20SmackDown.jpg" group-title="Boxing", SmackDown Vs SmackDown - usa network tv
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/61171/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pague%20Vs%20Richman.jpg" group-title="Boxing", Link 1
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/61822/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20Vs%20San%20Antonio%20Spurs.jpg" group-title="Basketball", Link 1
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/61834/load-playlist-multi?&.m3u8
