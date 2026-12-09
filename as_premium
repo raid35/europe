@@ -11,19 +11,3 @@ https://webtvstream.bhtelecom.ba/hls15/as_premium4.mpd?n=
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c18b6aa739be4c0b774605fcfb5d6b68:e41c3a6f7532b2e3a828d9580124c89d
 https://webtvstream.bhtelecom.ba/hls15/as_premium5.mpd?n=
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/La1.png" group-title="TV",La 1
-https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
-#EXTINF:-1 tvg-id=\"ESPN HD.uy\" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" group-title="⚽ESPN", ESPN 🇨🇴
-http://45.173.75.4:2061/play/a09z
-#EXTINF:-1 tvg-id=\"ESPN 2 HD.uy\" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" group-title="⚽ESPN", ESPN 2 🇨🇴
-http://181.224.200.5:2277/play/a02c/index.m3u8
-#EXTINF:-1 tvg-id=\"ESPN 3 HD.uy\" group-title="⚽ESPN" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" ,ESPN 3 🇨🇴
-http://181.224.200.5:2277/play/a02g/index.m3u8
-#EXTINF:-1 tvg-id=\"ESPN 5 HD.uy\" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" group-title="⚽ESPN", ESPN 4 🇨🇴
-http://181.224.200.5:2277/play/a02o/index.m3u8
-#EXTINF:-1 tvg-id=\"ESPN 5 HD.uy\" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" group-title="⚽ESPN", ESPN 5 🇨🇴
-http://181.224.200.5:2277/play/a02k/index.m3u8
-#EXTINF:-1 tvg-id=\"ESPN 6 HD.uy\" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" group-title="⚽ESPN", ESPN 6 🇨🇴
-http://181.224.200.5:2277/play/a02h/index.m3u8
-#EXTINF:-1 tvg-id=\"ESPN 7 HD.uy\" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" group-title="⚽ESPN", ESPN 7 🇨🇴
-http://181.224.200.5:2277/play/a02l/index.m3u8
