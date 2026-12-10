@@ -25,5 +25,9 @@ http://88.212.7.14/live/arena4/index.m3u8
 http://141.94.193.53/Match4_HD/index.m3u8
 #EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="M+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/58/Diema_Sport_2_logo.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" group-title="movistarplus|Bl|",BL | DIMA SPORT UHD 2
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
+#EXTINF:-1 tvg-id="Arena4.hu@SD" tvg-logo="https://i.imgur.com/uAaQDr6.png" group-title="Sports",Arena4
+http://88.212.7.14/live/arena4/index.m3u8
+#EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="M+" tvg-logo="https://sul.ge/images/televizia/setanta-sport-2.png" group-title="movistarplus|Bl|",BL |setanta-sport-2
+http://85.117.61.84/setanta2/index.m3u8
 
 
