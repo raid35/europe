@@ -1,4 +1,18 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="Setanta Sports 1" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEiXsbKyEtiOf_HFCJKidFJOoxn1fx6afdH1FJvRWqCJa8kQSXe1KN6wtc0sGUnqHTiZ-HshyCvI3SMlnc2RT372cLLDRGKlp5JDfvzON10X6t3c5_DeTSlw71m4EVbKnVkTtqj-4B3KaM1UT2Libbatnh9-IHyZKMLaouxmk1zbPQlbOkup1QeO8ERry78" group-title="Setanta Sports",Setanta Sports 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b62e606e6b577a47c0e3bd7e8bb5f979:0827a71f8cc3d9ee1074e6b9cd8ffdb0
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://tvcdn.tv.telia.lt/live/eds/Setanta_Sports_HD_H/DASH_5_CPIX_NPVR/Setanta_Sports_HD_H.mpd
+#EXTINF:-1 tvg-name="Setanta Sports 2" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEiXsbKyEtiOf_HFCJKidFJOoxn1fx6afdH1FJvRWqCJa8kQSXe1KN6wtc0sGUnqHTiZ-HshyCvI3SMlnc2RT372cLLDRGKlp5JDfvzON10X6t3c5_DeTSlw71m4EVbKnVkTtqj-4B3KaM1UT2Libbatnh9-IHyZKMLaouxmk1zbPQlbOkup1QeO8ERry78" group-title="Setanta Sports",Setanta Sports 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=60c452c4bc688bfdbebbe1a57fd5e59e:6d8296110d58f2fa54ddd2a31e5e900c
+#KODIPROP:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://tvcdn.tv.telia.lt/live/eds/Setanta_Sports2_HD_H/DASH_5_CPIX_NPVR/Setanta_Sports2_HD_H.mpd
 #EXTINF:-1 tvg-id="as_premium" tvg-logo="https://bigtv.rs/logo_kanala/arena_premium_4_hd.png" group-title="as_premium", as_premium 4
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
