@@ -26,26 +26,34 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m636pbwdoj/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=09d34ac8d64803c1f8b1bddada99d638:752ab3efc7eb3601c8d3c6b5a89ffa39
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gtq6ajvyxl/out/v1/5c522b4407bf46ffa06d4cec71c042e9/cenc.mpd
-#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=93e1d15c8dfd3e68de960641d116fbde:6904590fe67915b0efe7f617604c7ddc
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/muzlely5k1/out/v1/e6b6d6d8ffc544ed8ebbc5129ca0fb9a/cenc.mpd
-#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd
-#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd
-#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd
-#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 4
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 5
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 6
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=73dbf4db53f3b3ab2ee5d31e8a52d188:b600d9fde1f441554a0f981dced9b1d1
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4009rq8keo/out/v1/d8649e65c27f491eb479eb5f8040bdc2/cenc.mpd
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 7
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0f50911ca94963e80ce59a189d4b90aa:436e241be2a8fe317e45cc7a9a3115ab
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/prz0rkrufh/out/v1/3e1744230e064833b44a1dec9d1ba268/cenc.mpd
+#EXTINF:-1 tvg-id="SKY SPORTS EPL - FHD" tvg-logo="https://assets.goal.com/images/v3/bltfc85830165017545/Sky%20Sports.png?quality=60&auto=webp&format=pjpg" group-title="SKY", SKY SPORT DE 9
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ubiowncrej/out/v1/def874d66d3b4dfa99c354ee7d0855c0/cenc.mpd
 #EXTINF:-1 tvg-id="SKY SPORT F1 FHD" tvg-logo="https://m.media-amazon.com/images/M/MV5BMDQ1MGMyNGMtNTg0OC00NWNiLWI2N2QtNDFmZmYyOWIzYTU4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="SKY", SKY SPORT F1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
