@@ -88,16 +88,4 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b6e646d15d2ddfcf74c41ef6574b90fc:5c8bb38d3758dca73ad0ba63d6ba2841
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/jvrno3jef2/out/v1/0f66f4d875f04d7d91f6210461dd7b52/cenc.mpd
-#EXTINF:-1 tvg-logo="https://www.pwmania.com/wp-content/uploads/2026/02/01-wwe-nxt-logo-2026.jpeg" group-title="Boxing", WWE NXT 
-https://admin2.formaturamaxi.com.br/wwe.m3u8
-#EXTINF:-1 tvg-logo="https://tse1.mm.bing.net/th/id/OIP.Hy1XkBRSwopk6bdeTMq4PwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Boxing", AMC 
-http://138.121.15.230:9002/AMC/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.PJObI3vKptZAT4wajuncvgHaCa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Boxing", AXN 
-http://190.93.224.42/AXN/index.m3u8
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/R.e87c467d226f2bd57d110ab19f4d7a79?rik=LHmqcHraRTV1iA&pid=ImgRaw&r=0" group-title="Boxing", CINEMAX 
-http://23.237.104.106:8080/USA_CINEMAX_WEST/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://tse3.mm.bing.net/th/id/OIP.crrk5NsJ4IXLhpDqjeUQ2gHaEH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="Boxing", ANIMAL_PLANET 
-http://23.237.104.106:8080/USA_ANIMAL_PLANET/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://th.bing.com/th/id/R.e87c467d226f2bd57d110ab19f4d7a79?rik=LHmqcHraRTV1iA&pid=ImgRaw&r=0" group-title="Boxing", CINEMAX 
-http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 
